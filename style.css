@@ -1,0 +1,12 @@
+body{
+    background: aqua;
+}
+
+.login{
+    justify-self: center;
+}
+.sign{
+    justify-self: center;
+    align-items: center;
+   
+}
